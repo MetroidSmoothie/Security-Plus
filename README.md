@@ -2,10 +2,9 @@
 
 This repository contains my personal notes and study materials created while preparing for and acquiring the CompTIA Security + certification. These notes are educational in nature and reflect my own understanding and interpretations of the topics covered.
 
-The primary artifact in this repository is a **155 page PDF document** converted from a Word document I created while studying for the certification. The notes within were consolidated from the **Official CompTIA Security+ Study Guide (SY0-601)** and reorganized to reinforce understanding across all exam domains.
+The primary artifact in this repository is a **144 page PDF document** converted from a Word document I created while studying for the certification. The notes within were consolidated from the **Official CompTIA Security+ Study Guide (SY0-601)** and reorganized for study efficiency. 
 
-This repository is intended for **portfolio and learning reference purposes**. 
-**Note that the formatting of any screenshots may be skewed due to the fact that this is an old document**
+This is an informal document intended for **learning reference purposes**, any formatting mistakes reflect this. 
 
 ---
 
