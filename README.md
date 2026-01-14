@@ -1,4 +1,4 @@
-# CompTIA Security+ – Consolidated Study Notes
+# CompTIA Security+ Notes
 
 This repository contains my personal notes and study materials created while preparing for and acquiring the CompTIA Security + certification. These notes are educational in nature and reflect my own understanding and interpretations of the topics covered.
 
