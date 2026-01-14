@@ -41,6 +41,8 @@ The consolidated notes include coverage of all Security+ domains, including:
 - No sensitive information, credentials, or internal systems are included.
 
 ## Repository Contents
-Security Plus/
+
+```text
+Security+/
 ├── CompTIA_Security+_Notes.pdf
 └── README.md
